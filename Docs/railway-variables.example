@@ -1,0 +1,13 @@
+# Змінні середовища для сервісу FitnessClub.Api у Railway (Variables → Raw Editor).
+# Подвійне підкреслення "__" = вкладена секція appsettings.json.
+# MONGO_URL береться з сервісу MongoDB у тому ж проєкті Railway (reference variable).
+MongoDb__ConnectionString=${{MongoDB.MONGO_URL}}
+MongoDb__DatabaseName=FitnessClubDb
+Jwt__Key=<випадковий рядок ≥ 32 символів, напр. результат: openssl rand -base64 48>
+Jwt__Issuer=FitnessClub.Api
+Jwt__Audience=FitnessClub.Client
+Jwt__AccessTokenMinutes=15
+Jwt__RefreshTokenDays=7
+AdminSeed__Email=admin@fitness.local
+AdminSeed__Password=<власний пароль адміністратора>
+AllowedHosts=*

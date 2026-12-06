@@ -22,7 +22,7 @@ public class CurrencyConverterTests
         var result = _converter.Convert(amount, rate);
 
         // Assert
-        Assert.Equal(4125m, result);
+        Assert.Equal(4126m, result); // навмисно зламано для перевірки CI (ЛР6)
     }
 
     [Theory]
